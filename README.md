@@ -1,15 +1,25 @@
 # RECODE: REquirements recovery from CODE for adoption review of autonomous driving software
 
-[![Status](https://img.shields.io/badge/Status-Under_Review-yellow)]()
+[![Status](https://img.shields.io/badge/Status-Accepted_at_RE_2026-brightgreen)]()
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 > Companion repository for the paper:
-> *"RECODE: REquirements recovery from CODE for adoption review of autonomous driving software"* — Under review
+> *"RECODE: REquirements recovery from CODE for adoption review of autonomous driving software"*
+> Accepted to the **Industrial Innovation Track**, [IEEE International Requirements Engineering Conference (RE'26)](https://conf.researchr.org/home/RE-2026), Montréal, Canada · 17–21 August 2026.
 >
 > **Hanyang University** · Department of Automotive Engineering\
 > **Hyundai Motor Company** · Autonomous Driving System Development Team
 
 ---
+
+## News
+
+- **2026-05-18** — Paper accepted to the **Industrial Innovation Track** at **RE'26** (IEEE International Requirements Engineering Conference), Montréal, Canada.
+
+## Paper
+
+- 🔗 DOI: _to be added once assigned by IEEE_
+- 🎤 Venue: IEEE International Requirements Engineering Conference (RE'26), Industrial Innovation Track — Montréal, Canada, 17–21 August 2026
 
 ## Overview
 
@@ -63,7 +73,7 @@ Both configurations receive **identical task definitions** (same LLM (Claude Son
 
 | Material | Location | Description |
 |----------|----------|-------------|
-| Agent prompts | [`prompts/`](prompts/) | Complete system prompts for all six agents (available upon acceptance) |
+| Agent prompts | [`prompts/`](prompts/) | Complete system prompts for all six agents (RECODE multi-agent prompt to be released with the camera-ready version) |
 | Mutation catalog | [`evaluation/SQ1_Mutation_Catalog.md`](evaluation/SQ1_Mutation_Catalog.md) | 36 ground-truth mutations (20 I-type + 16 O-type) with injection details and ISO references |
 | Evaluation rubric | [`evaluation/SQ2_Evaluation_Rubric.md`](evaluation/SQ2_Evaluation_Rubric.md) | 10-criteria scoring rubric (Levels A/B/C) used for artifact quality assessment |
 
@@ -71,10 +81,14 @@ Both configurations receive **identical task definitions** (same LLM (Claude Son
 
 ```bibtex
 @inproceedings{na2026recode,
-    title     = {{RECODE: REquirements recovery from CODE for adoption review of autonomous driving software}},
     author    = {Na, Yuseung and Park, Jeongwoo and Koo, Jahyun and Kim, Chanwoo and Heo, Seungwoo and Bong, Sechang and Choi, Junyeol and Jo, Kichun},
-    booktitle = {TBD},
-    year      = {2026},  
+    booktitle = {2026 IEEE 34th International Requirements Engineering Conference (RE)},
+    title     = {{RECODE: REquirements recovery from CODE for adoption review of autonomous driving software}},
+    year      = {2026},
+    volume    = {},
+    number    = {},
+    pages     = {},
+    doi       = {},
 }
 ```
 
